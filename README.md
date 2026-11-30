@@ -1,10 +1,10 @@
 ## Hi, I'm Burak Ünye 👋
 
-**Unity Developer · C#** · Istanbul, Türkiye
+**Unity Developer · C#** · Esenler, Istanbul, Türkiye
 
 I'm a computer engineer building mobile, WebGL and multiplayer games with Unity and C#. I've worked on online multiplayer (Photon Fusion 2), AI agents (Unity ML-Agents) and educational games. I'm currently building **ReyMektebi**, a smart-board game platform for primary schools.
 
-🌐 **Portfolio with screenshots:** [burak-unye.vercel.app](https://burak-unye.vercel.app)
+🌐 **Portfolio with screenshots:** [burak-unye.vercel.app](https://burak-unye.vercel.app) · **LinkedIn:** [burak-ünye-neftî](https://www.linkedin.com/in/burak-%C3%BCnye-neft%C3%AE/)
 
 **Tech:** Unity (2D/3D, URP) · C# · Photon Fusion 2 · ML-Agents · WebGL & Android builds · level design & editor tools · Git · Blender · Illustrator · Next.js
 
@@ -67,15 +67,15 @@ Block-rolling puzzle with elemental forms and JSON-loaded level sections.<br/>
 <sub>3D puzzle · JSON levels</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/Burak168ny/Bolor-Clock-Jam-klon-"><img src="assets/color-block-jam.jpg" alt="Color Block Jam clone"/></a>
-<b><a href="https://github.com/Burak168ny/Bolor-Clock-Jam-klon-">Color Block Jam (clone)</a></b><br/>
+<a href="https://github.com/Burak168ny/Color-Block-Jam-clone"><img src="assets/color-block-jam.jpg" alt="Color Block Jam clone"/></a>
+<b><a href="https://github.com/Burak168ny/Color-Block-Jam-clone">Color Block Jam (clone)</a></b><br/>
 Built during my internship at Omicron Games: drag-out block puzzle with JSON level loading.<br/>
 <sub>Mobile puzzle · internship</sub>
 </td>
 </tr>
 </table>
 
-More: [Sky Roller (clone)](https://github.com/Burak168ny/Sky-Roller-klon-) · [Kapak](https://github.com/Burak168ny/Kapak) · [Propellers](https://github.com/Burak168ny/Propellers) · [ReyDress](https://github.com/Burak168ny/ReyDress)
+More: [Sky Roller (clone)](https://github.com/Burak168ny/Sky-Roller-clone) · [Kapak](https://github.com/Burak168ny/Kapak) · [Propellers](https://github.com/Burak168ny/Propellers) · [ReyDress](https://github.com/Burak168ny/ReyDress)
 
 ---
 
